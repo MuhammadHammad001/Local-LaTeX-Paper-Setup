@@ -1,0 +1,29 @@
+{
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Project build",
+      "tools": [
+        "paper-latexmk"
+      ]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "paper-latexmk",
+      "command": "bash",
+      "args": [
+        "%WORKSPACE_FOLDER%/scripts/latex-build.sh",
+        "%WORKSPACE_FOLDER%",
+        "%DOC_EXT%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%/build",
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+  "latex-workshop.synctex.indicator": "rectangle",
+  "latex-workshop.synctex.path": "../scripts/synctex.sh",
+  "latex-workshop.view.outline.sync.viewer": true
+}

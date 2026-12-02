@@ -1,0 +1,28 @@
+# Personal documents stay local by default; see README.md to enable versioning.
+work/*
+!work/.gitkeep
+
+# Build output
+build/
+.latex-build.lock
+.latex-build.json
+__pycache__/
+*.pyc
+
+# Common LaTeX artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bcf
+*.run.xml
+*.xdv
+*.dvi
+_minted-*/
